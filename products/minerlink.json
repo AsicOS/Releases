@@ -6,20 +6,20 @@
   "status": "available",
   "website": "https://asicos.net/asicos-minerlink/#minerlink-download",
   "latest": {
-    "version": "1.0.8",
-    "tag": "minerlink-v1.0.8",
-    "published_at": "2026-12-15T08:28:20Z",
+    "version": "1.0.9",
+    "tag": "minerlink-v1.0.9",
+    "published_at": "2026-12-15T08:49:03Z",
     "minimum_android": "8.0",
-    "size_bytes": 255482,
-    "sha256": "5dd817e3774ec853d3b1987718cd4db8a8f5cffe29b5cd4aa0284e94890daf9a",
-    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.8/AsicOS-MinerLink.apk",
-    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.8/AsicOS-MinerLink.apk.sha256",
-    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.8",
+    "size_bytes": 253718,
+    "sha256": "364888dd97a02a809784d61bc09a99e78ddf69b9663981319b9ac219a3cf8e36",
+    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.9/AsicOS-MinerLink.apk",
+    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.9/AsicOS-MinerLink.apk.sha256",
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.9",
     "whats_new": [
-      "Redesigned update dialog with a branded layout and clear release information",
-      "Live download progress, file verification and installation status",
-      "Dedicated Android 8 and 9 installer handling with permission and retry feedback",
-      "Existing account pairing, monitoring and miner controls retained"
+      "One-tap update with live green download progress inside the existing button",
+      "Automatic Android installation confirmation after APK verification",
+      "Official website download fallback when in-app updating is unavailable",
+      "Existing miner monitoring, account pairing and application security retained"
     ]
   }
 }
