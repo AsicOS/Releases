@@ -6,21 +6,19 @@
   "status": "available",
   "website": "https://asicos.net/asicos-minerlink/#minerlink-download",
   "latest": {
-    "version": "1.0.6",
-    "tag": "minerlink-v1.0.6",
-    "published_at": "2026-12-15T07:35:17Z",
+    "version": "1.0.7",
+    "tag": "minerlink-v1.0.7",
+    "published_at": "2026-12-15T08:12:35Z",
     "minimum_android": "8.0",
-    "size_bytes": 236185,
-    "sha256": "bb83242e86ac9334c7740cff65971334253071f308d894119faef21d8143f608",
-    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.6/AsicOS-MinerLink.apk",
-    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.6/AsicOS-MinerLink.apk.sha256",
-    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.6",
+    "size_bytes": 251462,
+    "sha256": "d30e6e80936d601d526fdb13f14edc6b4dd1b1fcbe19e072ba85f3a81dda14ed",
+    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.7/AsicOS-MinerLink.apk",
+    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.7/AsicOS-MinerLink.apk.sha256",
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.7",
     "whats_new": [
-      "Automatic update notifications",
-      "In-app APK download and installation",
-      "Secure update signature and checksum verification",
-      "Release highlights inside the app",
-      "Existing account and miner settings retained during updates"
+      "Premium glossy AsicOS launcher icon with adaptive vector artwork",
+      "Improved release security checks and verified application identity",
+      "Continued support for secure in-app updates and existing miner settings"
     ]
   }
 }
