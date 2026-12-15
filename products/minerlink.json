@@ -14,6 +14,13 @@
     "sha256": "341e68ad136b71f9e4923f003bd782696988562d9bd74559fa7c18139e2bdc5a",
     "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.5/AsicOS-MinerLink.apk",
     "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.5/AsicOS-MinerLink.apk.sha256",
-    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.5"
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.5",
+    "whats_new": [
+      "Enhanced application security and protected local credentials.",
+      "Smaller, optimized Android APK.",
+      "Update without uninstalling; existing account pairing and settings are retained.",
+      "Verified live miner monitoring, pool settings, fan speed and mining mode controls.",
+      "Verified automatic monitoring recovery after device restart."
+    ]
   }
 }
