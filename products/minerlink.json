@@ -3,7 +3,17 @@
   "product": "AsicOS MinerLink",
   "product_id": "minerlink",
   "channel": "stable",
-  "status": "pending",
+  "status": "available",
   "website": "https://asicos.net/asicos-minerlink/#minerlink-download",
-  "latest": null
+  "latest": {
+    "version": "1.0.5",
+    "tag": "minerlink-v1.0.5",
+    "published_at": "2026-12-15T06:51:35Z",
+    "minimum_android": "8.0",
+    "size_bytes": 227309,
+    "sha256": "341e68ad136b71f9e4923f003bd782696988562d9bd74559fa7c18139e2bdc5a",
+    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.5/AsicOS-MinerLink.apk",
+    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.5/AsicOS-MinerLink.apk.sha256",
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.5"
+  }
 }
