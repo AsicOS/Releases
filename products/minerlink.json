@@ -6,20 +6,20 @@
   "status": "available",
   "website": "https://asicos.net/asicos-minerlink/#minerlink-download",
   "latest": {
-    "version": "1.0.9",
-    "tag": "minerlink-v1.0.9",
-    "published_at": "2026-12-15T08:49:03Z",
+    "version": "1.0.10",
+    "tag": "minerlink-v1.0.10",
+    "published_at": "2026-12-17T16:12:06Z",
     "minimum_android": "8.0",
-    "size_bytes": 253718,
-    "sha256": "364888dd97a02a809784d61bc09a99e78ddf69b9663981319b9ac219a3cf8e36",
-    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.9/AsicOS-MinerLink.apk",
-    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.9/AsicOS-MinerLink.apk.sha256",
-    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.9",
+    "size_bytes": 256170,
+    "sha256": "80dd6cc2c7cd6833b09ed5bf675d7e8769c2e95a98d1c162a9e19701012a02b7",
+    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.10/AsicOS-MinerLink.apk",
+    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.0.10/AsicOS-MinerLink.apk.sha256",
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.0.10",
     "whats_new": [
-      "One-tap update with live green download progress inside the existing button",
-      "Automatic Android installation confirmation after APK verification",
-      "Official website download fallback when in-app updating is unavailable",
-      "Existing miner monitoring, account pairing and application security retained"
+      "Compact live Wi-Fi strength and battery indicators on Home",
+      "One-tap Verify Connection and Refresh Miners on Home",
+      "Compact online miner list with expandable readings and fresh scan results",
+      "Simpler AsicOS Live and official site shortcuts"
     ]
   }
 }
