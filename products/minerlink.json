@@ -6,20 +6,20 @@
   "status": "available",
   "website": "https://asicos.net/asicos-minerlink/#minerlink-download",
   "latest": {
-    "version": "1.1.1",
-    "tag": "minerlink-v1.1.1",
-    "published_at": "2026-12-23T04:15:40Z",
+    "version": "1.1.2",
+    "tag": "minerlink-v1.1.2",
+    "published_at": "2026-12-23T06:31:19Z",
     "minimum_android": "8.0",
-    "size_bytes": 257610,
-    "sha256": "d6117ca1698475955105df3324f1b370f644ebc905bce190f3c044f768971e29",
-    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.1/AsicOS-MinerLink.apk",
-    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.1/AsicOS-MinerLink.apk.sha256",
-    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.1.1",
+    "size_bytes": 257490,
+    "sha256": "ba173b0f5329c5ab81bba54ce542911a8dbb8522e33332ca3fcab21560689ad0",
+    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.2/AsicOS-MinerLink.apk",
+    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.2/AsicOS-MinerLink.apk.sha256",
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.1.2",
     "whats_new": [
-      "Compact Home dashboard with warnings only when action is needed",
-      "Automatic miner discovery on startup and Wi-Fi network changes",
-      "Removed duplicate Miner Configuration and Auto Detect controls; Refresh Miners remains",
-      "Existing pairing, monitoring, boot recovery and signing compatibility preserved"
+      "Simplified account setup with API key entry and Add button",
+      "Connected account settings show last sync, Verify Connection and Change API Key",
+      "Removed previous API key reuse and repeated setup instructions",
+      "Startup setup buttons appear only during initial setup"
     ]
   }
 }
