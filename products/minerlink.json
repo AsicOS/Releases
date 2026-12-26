@@ -6,20 +6,18 @@
   "status": "available",
   "website": "https://asicos.net/asicos-minerlink/#minerlink-download",
   "latest": {
-    "version": "1.1.2",
-    "tag": "minerlink-v1.1.2",
-    "published_at": "2026-12-23T06:31:19Z",
+    "version": "1.1.3",
+    "tag": "minerlink-v1.1.3",
+    "published_at": "2026-12-26T17:31:01Z",
     "minimum_android": "8.0",
-    "size_bytes": 257490,
-    "sha256": "ba173b0f5329c5ab81bba54ce542911a8dbb8522e33332ca3fcab21560689ad0",
-    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.2/AsicOS-MinerLink.apk",
-    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.2/AsicOS-MinerLink.apk.sha256",
-    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.1.2",
+    "size_bytes": 258726,
+    "sha256": "919d9844579ada642affd17d30e622b7037e9839b8cf33d667d7d327b656fc0d",
+    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.3/AsicOS-MinerLink.apk",
+    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.3/AsicOS-MinerLink.apk.sha256",
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.1.3",
     "whats_new": [
-      "Simplified account setup with API key entry and Add button",
-      "Connected account settings show last sync, Verify Connection and Change API Key",
-      "Removed previous API key reuse and repeated setup instructions",
-      "Startup setup buttons appear only during initial setup"
+      "Reports available miner MAC addresses and serial numbers to AsicOS Live for welcome bonus checks",
+      "Supports older miners that report just one of these identifiers"
     ]
   }
 }
