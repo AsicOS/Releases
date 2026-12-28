@@ -10,13 +10,15 @@ Connect, monitor and manage your ASIC mining infrastructure with the AsicOS ecos
 
 | Product | Platform | Official download |
 | --- | --- | --- |
-| AsicOS MinerLink | Android | [Product page](https://asicos.net/asicos-minerlink/#minerlink-download) · [Release index](products/minerlink.json) |
+| AsicOS MinerLink | Android | [Product page](https://asicos.net/minerlink/#minerlink-download) · [Release index](products/minerlink.json) |
 
 Additional products will appear here when their official releases are available.
 
 ## Release identification
 
-Each product has its own version sequence and release tag, such as `minerlink-v1.0.5`. Use the product's release index or official website to find the current version. The repository-wide GitHub “Latest” label is not a product-specific update channel.
+Each product has its own version sequence and release tag. Use the product's release index or official website to find the current version. The repository-wide GitHub “Latest” label is not a product-specific update channel.
+
+[Verify the MinerLink APK](https://github.com/AsicOS/AsicOS-Documentation/blob/main/guides/verify-download.md) · [Setup guides](https://github.com/AsicOS/AsicOS-Documentation) · [Trust Center](https://asicos.net/trust/)
 
 ## Download integrity
 
