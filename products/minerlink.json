@@ -6,22 +6,19 @@
   "status": "available",
   "website": "https://asicos.net/asicos-minerlink/#minerlink-download",
   "latest": {
-    "version": "1.1.9",
-    "tag": "minerlink-v1.1.9",
-    "published_at": "2026-12-29T06:37:57Z",
+    "version": "1.2.0",
+    "tag": "minerlink-v1.2.0",
+    "published_at": "2026-12-30T13:19:45Z",
     "minimum_android": "8.0",
-    "size_bytes": 288218,
-    "sha256": "94b3321017df9c6d97d49dd01cd44c857034e4cf6e3d481e1bc50d12ba7452d3",
-    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.9/AsicOS-MinerLink.apk",
-    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.1.9/AsicOS-MinerLink.apk.sha256",
-    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.1.9",
+    "size_bytes": 291898,
+    "sha256": "1d14abb68e67a05860463d310c580f9bb93d60e073ec57b065ba8ebf5b7a7a4e",
+    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.2.0/AsicOS-MinerLink.apk",
+    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.2.0/AsicOS-MinerLink.apk.sha256",
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.2.0",
     "whats_new": [
-      "Display miner speeds in suitable units and keep SHA-256 and Scrypt totals separate",
-      "Read current Braiins metrics when individual sensors include timestamps",
-      "Support validated Stock controls and Stratum TCP, SSL and TLS pool addresses on compatible devices",
-      "Upload ready miner readings sooner and recover from isolated upload failures",
-      "Recheck previously connected Bitmain miners before marking them offline",
-      "Use the current Vnish unit for each hashrate reading and show reported operating states and fan faults"
+      "Reconnect a phone when AsicOS Live confirms its previous account is no longer available",
+      "Retry or cancel interrupted account changes and start monitoring explicitly after a manual stop",
+      "Keep the last confirmed cloud status during uploads and show separate retry and rejection states"
     ]
   }
 }
