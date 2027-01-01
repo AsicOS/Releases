@@ -6,19 +6,19 @@
   "status": "available",
   "website": "https://asicos.net/asicos-minerlink/#minerlink-download",
   "latest": {
-    "version": "1.2.0",
-    "tag": "minerlink-v1.2.0",
-    "published_at": "2026-12-30T13:19:45Z",
+    "version": "1.2.3",
+    "tag": "minerlink-v1.2.3",
+    "published_at": "2027-01-01T16:34:18Z",
     "minimum_android": "8.0",
-    "size_bytes": 291898,
-    "sha256": "1d14abb68e67a05860463d310c580f9bb93d60e073ec57b065ba8ebf5b7a7a4e",
-    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.2.0/AsicOS-MinerLink.apk",
-    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.2.0/AsicOS-MinerLink.apk.sha256",
-    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.2.0",
+    "size_bytes": 301790,
+    "sha256": "97beb91a68dd569cfdb324d95b138c0b3892dbcf24d785f64d691cde58338ed5",
+    "apk_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.2.3/AsicOS-MinerLink.apk",
+    "checksum_url": "https://github.com/AsicOS/Releases/releases/download/minerlink-v1.2.3/AsicOS-MinerLink.apk.sha256",
+    "release_url": "https://github.com/AsicOS/Releases/releases/tag/minerlink-v1.2.3",
     "whats_new": [
-      "Reconnect a phone when AsicOS Live confirms its previous account is no longer available",
-      "Retry or cancel interrupted account changes and start monitoring explicitly after a manual stop",
-      "Keep the last confirmed cloud status during uploads and show separate retry and rejection states"
+      "Review tuned and untuned VNish presets in AsicOS Live for miners with a verified identity",
+      "Recheck miner identity, preset list and power supply requirements before saving a confirmed preset",
+      "Read the preset back and report tuning state when available. Mining may pause during tuning."
     ]
   }
 }
